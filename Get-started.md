@@ -5,6 +5,27 @@ Visit [Docker Page](https://www.docker.com/products/docker-desktop) to install D
 
 **NOTE:** _Docker by default is installed with 2GB memory. To have multiple services like mysql and elastic search running in docker, minimum 6-8GB memory will be required. This can be set in Docker preferences/resources._
 
+# Run
+
+`sh stack_box.sh <client-1> <client-2> <service-1> <service-2>`
+
+Jump to [_**example-stacks**_](https://github.com/Stack-Box/StackBox/wiki/Get-started#1-flask-vue-mysql-elasticsearch) to quickly try a run
+
+# Support
+## Supported Clients
+
+- vue
+- flask
+
+## Supported Services
+
+- mysql
+- elasticsearch
+- kibana
+- nginx
+- kafka (BROKEN!! - https://github.com/Stack-Box/StackBox/issues/21)
+- zookeper
+
 # Example Stacks
 
 The following is a list of example stacks you could spin-up using Stackbox and quickly get-started with your development.
