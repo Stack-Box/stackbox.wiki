@@ -21,3 +21,8 @@ Most services are pre-configured to make sure the frontend and backend can seaml
 * Single node cluster
 * Populated in the `stack` index with some data in [elasticsearch.py](https://github.com/Stack-Box/StackBox/blob/master/flask/client/elasticsearch.py#L47)
 * Can be bought up along with kibana (another stackbox supported service) to aid in querying.
+
+### 3. Kafka
+* Exposed via flask-sockets to [produce](https://github.com/Stack-Box/StackBox/blob/master/flask/app.py#L47) and [consume](https://github.com/Stack-Box/StackBox/blob/master/flask/app.py#L27) from stackbox kafka topic.
+* Standalone [consumer.py](https://github.com/Stack-Box/StackBox/blob/master/kafka/consumer.py) and [producer.py](https://github.com/Stack-Box/StackBox/blob/master/kafka/producer.py) can also be used to test the kafka setup.
+* (index.html)[https://github.com/Stack-Box/StackBox/blob/master/kafka/index.html] has barebones ajax and html to connect to flask-kafka to produce and consume messages.
