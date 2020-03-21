@@ -9,7 +9,7 @@ When trying to bring up multiple containers, it's important to have 6-8GB memory
 ## Debugging tips
 
 ### 1. List containers or see logs
-Use `docker ps` to list containers and see all the containers that you asked for are up. If not look into (logs)[https://github.com/Stack-Box/StackBox/tree/master/logs] for logs on each of the docker-compose stages.
+Use `docker ps` to list containers and see all the containers that you asked for are up. If not look into [logs](https://github.com/Stack-Box/StackBox/tree/master/logs) for logs on each of the docker-compose stages.
 
 ### 2. Application/services error logs
 If all your containers are up and yet the services are not working as expected. Use one of the following to debug.
