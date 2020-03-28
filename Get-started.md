@@ -7,7 +7,9 @@ Visit [Docker Page](https://www.docker.com/products/docker-desktop) to install D
 
 # Run
 
-`sh stack_box.sh <client-1> <client-2> <service-1> <service-2>`
+`sh stack_box.sh`
+
+Follow the menu options to select clients and services for your stack.
 
 Jump to [_**example-stacks**_](https://github.com/Stack-Box/StackBox/wiki/Get-started#1-flask-vue-mysql-elasticsearch) to quickly try a run
 
@@ -33,7 +35,9 @@ The following is a list of example stacks you could spin-up using Stackbox and q
 ## 1. Flask-Vue-Mysql-Elasticsearch
 ### Run
 
-`sh stack_box.sh flask vue mysql elasticsearch`
+`sh stack_box.sh`
+
+Choose vue for frontend, flask for backend. Choose mysql and elasticsearch (with/without kibana) for services.
 
 ### Test
 After the run is finished, the final log should look like the one below.
