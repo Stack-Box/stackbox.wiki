@@ -25,7 +25,7 @@ Jump to [_**example-stacks**_](https://github.com/Stack-Box/StackBox/wiki/Get-st
 - elasticsearch
 - kibana
 - nginx
-- kafka (BROKEN!! - https://github.com/Stack-Box/StackBox/issues/21)
+- kafka
 - zookeper
 
 # Example Stacks
