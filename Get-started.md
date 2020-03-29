@@ -7,11 +7,25 @@ Visit [Docker Page](https://www.docker.com/products/docker-desktop) to install D
 
 # Run
 
-`sh stack_box.sh`
+### Brew installation
+
+```
+brew tap Stack-Box/tap
+brew install stackbox
+stackbox
+```
+Creates a folder names `stackbox` in the current directory with all source.
+
+### From source
+
+```
+sh stackbox.sh
+```
 
 Follow the menu options to select clients and services for your stack.
 
-Jump to [_**example-stacks**_](https://github.com/Stack-Box/StackBox/wiki/Get-started#1-flask-vue-mysql-elasticsearch) to quickly try a run
+Jump to [_**example-stacks**_](https://github.com/Stack-Box/StackBox/blob/master/README.md#example-stacks) to quickly try a run
+
 
 # Support
 ## Supported Clients
@@ -35,7 +49,11 @@ The following is a list of example stacks you could spin-up using Stackbox and q
 ## 1. Flask-Vue-Mysql-Elasticsearch
 ### Run
 
-`sh stack_box.sh`
+Run from source - `sh stackbox.sh` 
+
+or
+
+Run from Brew installation -  `stackbox`
 
 Choose vue for frontend, flask for backend. Choose mysql and elasticsearch (with/without kibana) for services.
 
