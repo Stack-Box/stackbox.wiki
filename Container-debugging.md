@@ -24,3 +24,5 @@ From here all tables and databases can be accessed
 `mongo`
 `show dbs`
 `use stackbox`
+
+We can access the collections(tables) and its contents from here.
