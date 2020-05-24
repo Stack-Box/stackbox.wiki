@@ -17,7 +17,7 @@ From here all tables and databases can be accessed
 1. Find the container id and name for mongoDB
 `docker ps`
 
-2.Exec into container 
+  2.Exec into container 
 `docker exec -it <mongo-container-name> bash`
 
 3. Access database
